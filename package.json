@@ -1,0 +1,12 @@
+{
+  "name": "lucky-roll",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "一卷好运：用旅行照片做的肉鸽构筑网页小游戏",
+  "scripts": {
+    "start": "python3 -m http.server 8123",
+    "check": "node tools/check.js",
+    "sim": "node tools/sim.js good 60"
+  }
+}
